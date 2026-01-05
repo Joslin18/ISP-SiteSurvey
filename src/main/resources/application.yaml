@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/sitesurvey?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: survey_user
+    password: strong_password
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update   # auto-create/update tables from entities
+    show-sql: true       # log SQL queries
+
+jwt:
+  secret: "mysupersecretkeymysupersecretkeymysupersecretkey"  # at least 32 chars
+  expiration: 3600000   # 1 hour in milliseconds
